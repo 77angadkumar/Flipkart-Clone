@@ -1,0 +1,33 @@
+{
+  "name": "bazaarly-flipkart-inspired",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Full-stack Flipkart-inspired ecommerce platform with Next.js, Express, MongoDB, JWT, payments, sockets, and admin tooling.",
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev -w backend\" \"npm run dev -w frontend\"",
+    "build": "npm run build -w backend && npm run build -w frontend",
+    "lint": "npm run lint -w frontend && npm run lint -w backend",
+    "seed": "npm run seed -w backend",
+    "format": "prettier --write \"**/*.{ts,tsx,js,json,md,css}\""
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.5.0",
+    "concurrently": "^9.1.2",
+    "prettier": "^3.4.2",
+    "tailwindcss": "^4.3.0"
+  },
+  "overrides": {
+    "postcss": "^8.5.10"
+  },
+  "engines": {
+    "node": ">=20.11.0",
+    "npm": ">=10.0.0"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2"
+  }
+}
